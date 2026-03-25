@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Arthur Leite Beserra</title>
+    <style>
+        .container 
+        {
+            display: flex; 
+            align-items: center; 
+            gap: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Arthur Leite Beserra</h1>
+    <div class="container">
+        <img src="20250906_145522.jpg" alt="Imagem minha" style="width: 150px; border-radius: 100px;">
+        <p>Eu estou cursando ciencia da computação, porém estudando HTML atraves <br> do curso do Guanabara. Esse é o meu primeiro site que faço.</p>
+    </div>
+    <div>
+        <br><p>Caso queira entrar em contato comigo, em baixo está minhas redes sociais.</p>
+       <p>Meu <a href="https://www.instagram.com/tutu_leite01/" target="_blank" rel="external">instagram</a> é esse.</p>
+        <p>Meu <a href="https://x.com/Sem_nome_legal1" target="_blank" rel="external">twitter</a> ou <a href="https://x.com/Sem_nome_legal1" target="_blank" rel="external">x</a>.</p>
+    </div>
+</body>
+</html>
